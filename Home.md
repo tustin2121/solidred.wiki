@@ -1,0 +1,7 @@
+Welcome to the Solid Red wiki!
+
+Reference starting point for fixes that Red++ did: https://github.com/TheFakeMateo/rpp-backup/commits/master?after=544301cb528055358fbe293a3c667fdcfbc292e5+1399
+
+Initial commit: https://github.com/TheFakeMateo/rpp-backup/commit/a01959f515c9632ca88d37c708d97b3076dffff7
+
+I was told Red++ was a fixup hack first, but apparently that was never the case, as they're adding new types from the initial commit. Which is cool and all, but not what I was looking for.
