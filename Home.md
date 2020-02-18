@@ -9,3 +9,4 @@ I was told Red++ was a fixup hack first, but apparently that was never the case,
 ---------------------
 
 Brock through Walls fix? https://github.com/luckytyphlosion/pokered_fastmenu/commit/145b490a48ac33892537aad16c3df909fb32cf6b
+And reimplementation? https://github.com/luckytyphlosion/pokered_fastmenu/commit/8343ae42aade79ab38bc804d94705b2a501ca376
