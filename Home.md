@@ -7,6 +7,11 @@ Initial commit: https://github.com/TheFakeMateo/rpp-backup/commit/a01959f515c963
 I was told Red++ was a fixup hack first, but apparently that was never the case, as they're adding new types from the initial commit. Which is cool and all, but not what I was looking for.
 
 ---------------------
+Rage/Thrash/Petal Dance accuracy problem:
+https://www.youtube.com/watch?v=NC5gbJeExbs
+https://discordapp.com/channels/148079346685313034/148080089488162817/679210429733666827
+
+---------------------
 
 Brock through Walls fix? https://github.com/luckytyphlosion/pokered_fastmenu/commit/145b490a48ac33892537aad16c3df909fb32cf6b
 And reimplementation? https://github.com/luckytyphlosion/pokered_fastmenu/commit/8343ae42aade79ab38bc804d94705b2a501ca376
