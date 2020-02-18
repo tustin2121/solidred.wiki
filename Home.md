@@ -5,3 +5,7 @@ Reference starting point for fixes that Red++ did: https://github.com/TheFakeMat
 Initial commit: https://github.com/TheFakeMateo/rpp-backup/commit/a01959f515c9632ca88d37c708d97b3076dffff7
 
 I was told Red++ was a fixup hack first, but apparently that was never the case, as they're adding new types from the initial commit. Which is cool and all, but not what I was looking for.
+
+---------------------
+
+Brock through Walls fix? https://github.com/luckytyphlosion/pokered_fastmenu/commit/145b490a48ac33892537aad16c3df909fb32cf6b
