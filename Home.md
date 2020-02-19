@@ -3,11 +3,11 @@ Note: The bug is currently fixed only if it is checked off.
 
 ### Big and Well Known
 
-* [X] **Encounter tile glitch** [[G]](https://glitchcity.info/wiki/2x2_block_encounter_glitches) ([switch to 8,9](https://discordapp.com/channels/333356453928894466/333366468794122240/672666681906298920))
+* [X] **Encounter tile glitch** [[G]](https://glitchcity.info/wiki/2x2_block_encounter_glitches) [[Commit]](https://github.com/tustin2121/solidred/commit/dd24eeb13d16490d47cedc9d119bb007939d1715) [[Documented]](https://github.com/tustin2121/solidred/wiki/Fix:-Encounter-Tile-Check-Discrepancy)
 	* [X] **Cinnabar Coast tiles** (The ability to run into unintended pokemon on Cinnabar Coast).
 	* [X] **Old Man Glitch** [[B]](https://bulbapedia.bulbagarden.net/wiki/Old_man_glitch)
 	* [X] **Fight Safari Zone Pokémon trick** [[B]](https://bulbapedia.bulbagarden.net/wiki/Fight_Safari_Zone_Pok%C3%A9mon_trick)
-	* [X] **Viridian Forest flower tiles give no encounters**
+	* [X] **Viridian Forest flower tiles** (they give no encounters)
 * [ ] **Glitch City** [[B]](https://bulbapedia.bulbagarden.net/wiki/Glitch_City) (Default to a valid city where possible)
 * [ ] **Glitch Mons** (Provide proper error handling pokemon for undefined/glitch mons).
 * [ ] **Super Glitch** [[B]](https://bulbapedia.bulbagarden.net/wiki/Super_Glitch_(move)) (provide proper redirect to a move like Splash as error handling)
