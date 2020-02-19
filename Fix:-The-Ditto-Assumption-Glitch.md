@@ -1,4 +1,4 @@
-**The Ditto Assumption Glitch** (aka the [Transform Assumption Glitch](https://glitchcity.info/wiki/Transform_assumption_glitch) is a bug where the game assumes that if the pokemon caught was Transformed, that it was originally a Ditto. This was a fine assumption to make when they only had Ditto, the only pokemon to naturally learn Transform. However, this assumption fell apart when they added Mew, who learns Transform, or when they added Mirror Move, so the random bird your facing can also Transform.
+**The Ditto Assumption Glitch** (aka the [Transform Assumption Glitch](https://glitchcity.info/wiki/Transform_assumption_glitch)) is a bug where the game assumes that if the pokemon caught was Transformed, that it was originally a Ditto. This was a fine assumption to make when they only had Ditto, the only pokemon to naturally learn Transform. However, this assumption fell apart when they added Mew, who learns Transform, or when they added Mirror Move, so the random bird your facing can also Transform.
 
 [[Commit which fixes this glitch]](https://github.com/tustin2121/solidred/commit/a7131b477c19b68d67d9f7a1501dbfa8ff9c23ff)
 
