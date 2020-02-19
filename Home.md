@@ -1,4 +1,12 @@
-# Things Fixed in this ROM
+# Why SolidRed?
+The purpose of the solidred project is threefold:
+* to provide a hack that provides the original gen 1 experience without any game breaking bugs.
+* to provide a solid baserom, free of vanilla bugs, to make future gen 1 hacks from.
+* to provide a central repository of documented fixes for vanilla bugs to be applied to existing gen 1 hacks.
+
+This repository does not add any quality of life changes, nor insert future generation additions, nor change any design choices made in the original game. It's purpose is simply to fix bugs and glitches.
+
+## Things Fixed in this ROM
 Note: The bug is currently fixed only if it is checked off. 
 
 ### Big and Well Known
@@ -87,14 +95,13 @@ Note: The bug is currently fixed only if it is checked off.
 Some bugs are beyond the scope of this project. This can involve things which aren't game breaking, are visual only, were deliberate design choices (even if those choices were changed in later generations), or that would require major changes to the gameplay engine (which is much further than the scope of this project). These include:
 
 * The behavior of moves like **Bind and Wrap** (Design choice; beyond project scope)
-* **The Red Bar glitch** [[B]](https://bulbapedia.bulbagarden.net/wiki/List_of_glitches_in_Generation_I#Red_Bar_Glitch) (Not really detrimental)
-* **Freezing in Oak's Lab** [[B]](https://bulbapedia.bulbagarden.net/wiki/List_of_glitches_in_Generation_I#Freezing_the_game_in_Oak.27s_Laboratory) (Doesn't affect anything, just pauses the game)
+* **The Red Bar glitch** [[B]](https://bulbapedia.bulbagarden.net/wiki/List_of_glitches_in_Generation_I#Red_Bar_Glitch) (Not really detrimental, used often in speedrunning)
+* **Freezing in Oak's Lab** [[B]](https://bulbapedia.bulbagarden.net/wiki/List_of_glitches_in_Generation_I#Freezing_the_game_in_Oak.27s_Laboratory) (Doesn't affect anything, just pauses the game momentarily)
 * **Fishing Indoors** [[B]](https://bulbapedia.bulbagarden.net/wiki/List_of_glitches_in_Generation_I#Indoors_fishing_oversight) (Design choice)
-* **Lift to Same Floor** [[B]](https://bulbapedia.bulbagarden.net/wiki/List_of_glitches_in_Generation_I#Lift_goes_to_the_same_floor) (Doesn't affect anything, just pauses the game)
+* **Lift to Same Floor** [[B]](https://bulbapedia.bulbagarden.net/wiki/List_of_glitches_in_Generation_I#Lift_goes_to_the_same_floor) (Doesn't affect anything, just pauses the game momentarily)
 * **SS Anne Truck** [[G]](https://glitchcity.info/wiki/S.S._Anne_Ship_Truck) (Will not fix methods of leaving the ship without it setting sail: beyond project scope)
 * **Coastal Flooding** [[G]](https://glitchcity.info/wiki/Coastal_Flooding) (Engine limitation: beyond project scope; visual only)
 * **Disappearing NPCs**[[G]](https://glitchcity.info/wiki/Disappearing_NPC_glitch) (Engine limitation: beyond project scope)
 * **Cross-Route Sign Posts** [[G]](https://glitchcity.info/wiki/Cycling_Road_sign_glitch) (Engine limitation)
 * **Invisible Tree Glitch** [[G]](https://glitchcity.info/wiki/Invisible_tree_glitch) (Engine limitation)
 * **Jump and Land on NPC** [[G]](https://glitchcity.info/wiki/Landing_on_an_NPC) (Engine limitation: beyond project scope)
-
