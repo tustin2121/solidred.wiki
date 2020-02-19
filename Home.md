@@ -27,7 +27,7 @@ Note: The bug is currently fixed only if it is checked off.
 * [ ] **Safari Zone Timer Glitch** (The safari timer flag not being saved, allowing the timer to go off outside the zone.)
 * [ ] **Glitch City via Safari Zone** (The bug where leaving the safari zone building may cause a load into Glitch City if entered via timer expiration.)
 * [ ] **Bike Shop Instant Text glitch** [[B]](https://bulbapedia.bulbagarden.net/wiki/List_of_glitches_in_Generation_I#Instant_Text_trick) [[G]](https://glitchcity.info/wiki/Bike_Shop_instant_text_glitch) (reset instant text bit on b)
-* [X] **Oak's pokeball delivery text overlap** [[B]] [[Commit]](https://github.com/tustin2121/solidred/commit/6d59fec155fbfc4f867572bec0bf0f6d226a5892)(https://bulbapedia.bulbagarden.net/wiki/List_of_glitches_in_Generation_I#Oak_Pok.C3.A9_Ball_delivery_text_overlapping)
+* [X] **Oak's pokeball delivery text overlap** [[B]](https://bulbapedia.bulbagarden.net/wiki/List_of_glitches_in_Generation_I#Oak_Pok.C3.A9_Ball_delivery_text_overlapping) [[Commit]](https://github.com/tustin2121/solidred/commit/6d59fec155fbfc4f867572bec0bf0f6d226a5892)
 * [ ] **Walk over Walls via Safari Zone** (Timer expiration during jumping, step counter should not be decremented mid-jump).
 * [X] **Biking Reset Oversight** [[B]](https://bulbapedia.bulbagarden.net/wiki/List_of_glitches_in_Generation_I#Save_reset_oversight) [[G]](https://glitchcity.info/wiki/WRAM_clear_oversight_(Generation_I)) [[Commit]](https://github.com/tustin2121/solidred/commit/612d9ff32f5ad7c9f84f19faa97365bed027a73b)
 * [ ] **Cinnabar Door Freeze** [[G]](https://glitchcity.info/wiki/Infinite_Blaine_Door)
