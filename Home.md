@@ -27,12 +27,12 @@ Note: The bug is currently fixed only if it is checked off.
 * [ ] **Safari Zone Timer Glitch** (The safari timer flag not being saved, allowing the timer to go off outside the zone.)
 * [ ] **Glitch City via Safari Zone** (The bug where leaving the safari zone building may cause a load into Glitch City if entered via timer expiration.)
 * [ ] **Bike Shop Instant Text glitch** [[B]](https://bulbapedia.bulbagarden.net/wiki/List_of_glitches_in_Generation_I#Instant_Text_trick) [[G]](https://glitchcity.info/wiki/Bike_Shop_instant_text_glitch) (reset instant text bit on b)
-* [X] **Oak's pokeball delivery text overlap** [[B]](https://bulbapedia.bulbagarden.net/wiki/List_of_glitches_in_Generation_I#Oak_Pok.C3.A9_Ball_delivery_text_overlapping)
+* [X] **Oak's pokeball delivery text overlap** [[B]] [[Commit]](https://github.com/tustin2121/solidred/commit/6d59fec155fbfc4f867572bec0bf0f6d226a5892)(https://bulbapedia.bulbagarden.net/wiki/List_of_glitches_in_Generation_I#Oak_Pok.C3.A9_Ball_delivery_text_overlapping)
 * [ ] **Walk over Walls via Safari Zone** (Timer expiration during jumping, step counter should not be decremented mid-jump).
-* [X] **Biking Reset Oversight** [[B]](https://bulbapedia.bulbagarden.net/wiki/List_of_glitches_in_Generation_I#Save_reset_oversight) [[G]](https://glitchcity.info/wiki/WRAM_clear_oversight_(Generation_I))
+* [X] **Biking Reset Oversight** [[B]](https://bulbapedia.bulbagarden.net/wiki/List_of_glitches_in_Generation_I#Save_reset_oversight) [[G]](https://glitchcity.info/wiki/WRAM_clear_oversight_(Generation_I)) [[Commit]](https://github.com/tustin2121/solidred/commit/612d9ff32f5ad7c9f84f19faa97365bed027a73b)
 * [ ] **Cinnabar Door Freeze** [[G]](https://glitchcity.info/wiki/Infinite_Blaine_Door)
 * [ ] **Invisible PCs** [[B]](https://bulbapedia.bulbagarden.net/wiki/List_of_glitches_in_Generation_I#Invisible_PC_access) [[G]](https://glitchcity.info/wiki/Invisible_PCs) (Either remove access or add PC to tile)
-* [ ] **Overworld sprite misplacement (aka "Amazing Man")** [[B]](https://bulbapedia.bulbagarden.net/wiki/List_of_glitches_in_Generation_I#Overworld_sprite_misplacement)** [[G]](https://glitchcity.info/wiki/Amazing_Man) (Port yellow fix)
+* [ ] **Overworld sprite misplacement (aka "Amazing Man")** [[B]](https://bulbapedia.bulbagarden.net/wiki/List_of_glitches_in_Generation_I#Overworld_sprite_misplacement) [[G]](https://glitchcity.info/wiki/Amazing_Man) (Port yellow fix)
 * [ ] **Lift Key overworld misplacement** [[B]](https://bulbapedia.bulbagarden.net/wiki/List_of_glitches_in_Generation_I#Lift_Key_overworld_misplacement) (Port Yellow fix of dropping immedeately)
 * [ ] **Musical Hole glitch** [[G]](https://glitchcity.info/wiki/Bicycle_music_hole_glitch) (Port yellow fix)
 * [ ] **New Game Pokemon Cry Mismatch** [[B]](https://bulbapedia.bulbagarden.net/wiki/List_of_glitches_in_Generation_I#New-game_Nidorino_cry_oversight) [[G]](https://glitchcity.info/wiki/Introduction_Nidorino_glitch)
@@ -48,17 +48,17 @@ Note: The bug is currently fixed only if it is checked off.
 
 ### Battle Related
 
-* [X] **Ghost Marowak Bypass Glitch** [[G]](https://glitchcity.info/wiki/Go_past_the_Marowak_ghost_without_a_Silph_Scope) (The ability to use a PokeDoll or Teleport to win the ghostly Marowak fight, init wBattleResult to 2 at start of battle).
+* [X] **Ghost Marowak Bypass Glitch** [[G]](https://glitchcity.info/wiki/Go_past_the_Marowak_ghost_without_a_Silph_Scope) [[Commit]](https://github.com/tustin2121/solidred/commit/ceffb7f38668387d14d4eb4b3a87488d37942467) [[Documented]](https://github.com/tustin2121/solidred/wiki/Fix:-Ghost-Marowak-Skip)
 * [ ] **Ghost Identity Unveiling Glitch** (The ability to see a wild ghost without the Silph Scope via viewing the stats menu.)
 * [ ] **Cooltrainer Glitch** [[B]](https://bulbapedia.bulbagarden.net/wiki/List_of_glitches_in_Generation_I#--) [[B]](https://bulbapedia.bulbagarden.net/wiki/--_(move)) [[G]](https://glitchcity.info/wiki/Move_0x00_corruption_(Generation_I))
 	* [ ] **Empty Move Swapping during Transform** (Port yellow fix, which disallows transform to be swapped down.)
 	* [ ] **Empty Move Default Name** (Default name is some random part of memory, prevent this.)
 	* [ ] **Empty Moveset allows Access** (If the pokemon knows no moves, force pokemon to use Struggle instead.)
-* [X] **Ditto Assumption Glitch** (Fix problem with transform being used by someone other than Ditto in wild leading to Ditto being caught.)
+* [X] **Ditto Assumption Glitch** [[G]](https://glitchcity.info/wiki/Transform_assumption_glitch) [[Commit]](https://github.com/tustin2121/solidred/commit/a7131b477c19b68d67d9f7a1501dbfa8ff9c23ff) [[Documented]](https://github.com/tustin2121/solidred/wiki/Fix:-The-Ditto-Assumption-Glitch)
 * [ ] **Invulnerability glitch** [[G]](https://glitchcity.info/wiki/Invulnerability_glitch)
 * [ ] **HP Recovery Move Failure** [[B]](https://bulbapedia.bulbagarden.net/wiki/List_of_glitches_in_Generation_I#HP_recovery_move_failure)
 * [ ] **Catch rate errors** [[B]](https://bulbapedia.bulbagarden.net/wiki/List_of_glitches_in_Generation_I#Catch_rate_errors)
-* [X] **Psywave Desync Bug** [[B]](https://bulbapedia.bulbagarden.net/wiki/List_of_glitches_in_Generation_I#Psywave_desynchronization) (Psywave always does at least 1 damage now.)
+* [X] **Psywave Desync Bug** [[B]](https://bulbapedia.bulbagarden.net/wiki/List_of_glitches_in_Generation_I#Psywave_desynchronization) [[Commit]](https://github.com/tustin2121/solidred/commit/a39c719d9bb11d9d1aeabc7b2c872fe9637fed5e) (Psywave always does at least 1 damage now.)
 * [ ] **Leech Seed / Toxic Stacking** [[G]](https://glitchcity.info/wiki/Leech_Seed_and_Toxic_stacking)
 * [ ] **Rage accuracy softlock** [[B]](https://bulbapedia.bulbagarden.net/wiki/Rage_(move)#Generation_I)
 * [ ] **Haze-Freeze Glitch** [[G]](https://glitchcity.info/wiki/Haze_glitch)
