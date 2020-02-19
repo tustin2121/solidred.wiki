@@ -25,7 +25,7 @@ Note: The bug is currently fixed only if it is checked off.
 
 * [ ] **One-Frame Control Glitch** (Fix ability to control for a frame before forced movement).
 	* [ ] **Interacting while facing wrong direction** [[G]](https://glitchcity.info/wiki/Activating_events_while_facing_the_wrong_way)
-	* [ ] **Trainer Fly** (ability to pause the frame before a trainer spots you).
+	* [ ] **Trainer-Fly** [[G]](https://glitchcity.info/wiki/Trainer_escape_glitch) (ability to pause the frame before a trainer spots you).
 	* [ ] **Pewter Gym Skip** [[B]](https://bulbapedia.bulbagarden.net/wiki/Pewter_Gym_skip_glitch)
 	* [ ] **Cycling Road Access without Bike** [[G]](https://glitchcity.info/wiki/Go_on_Cycling_Road_without_a_Bicycle)
 * [ ] **Cable Club Escape Glitch** [[G]](https://glitchcity.info/wiki/Cable_Club_escape_glitch)
