@@ -42,3 +42,5 @@ This change fixes the source of several categorized glitches:
 * The Old Man Glitch [[B]](https://bulbapedia.bulbagarden.net/wiki/Old_man_glitch) (the Old Man still stores his name in the grass encounter table, but it doesn't get referenced anywhere where it shouldn't)
 * The ability to fight Safari Zone pokemon outside the Safari Zone [[B]](https://bulbapedia.bulbagarden.net/wiki/Fight_Safari_Zone_Pok%C3%A9mon_trick)
 * The encounterless tiles in Viridian Forest, as mentioned above.
+
+(Thanks to [m4-used-rollout](https://github.com/m4-used-rollout) for this explanation and fix)
